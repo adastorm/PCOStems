@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>PCOStems</title>
+    <item>
+      <title>1.7</title>
+      <pubDate>Tue, 22 Dec 2026 15:32:21 +0000</pubDate>
+      <sparkle:version>1.7</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="markdown"><![CDATA[
+### Added
+- **Automatic updates.** The app checks for a new version once a day and offers to install it. You can also choose
+  PCOStems > Check for Updates…
+- **A guided installer** that explains what you need, installs to Applications and can open the app when it's done.
+- Acknowledgements for the open-source software inside the app, in the Help menu.
+
+### Changed
+- The built app no longer contains folder names from the Mac it was built on.]]></description>
+      <enclosure url="https://github.com/adastorm/PCOStems/releases/download/v1.7/PCOStems-1.7.zip" type="application/octet-stream" sparkle:edSignature="+jpxDIhUn8ewBfiMG3GOSURcWNL/MZwb/q58plOWCLN5G7hfnBkp5LAjqh/7uoeJU4hQNq89M/SpSLi9/UCLAQ==" length="6987875"/>
+    </item>
+  </channel>
+</rss>
