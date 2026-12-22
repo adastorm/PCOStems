@@ -4,12 +4,16 @@ A Mac app that splits a song into its instruments and makes a practice track for
 
 **[Download the latest version](https://github.com/adastorm/PCOStems/releases/latest)** (the `.pkg` file)
 
+![A song split into its instruments, with an export list beside it](images/results.png)
+
 - Bring audio files, search YouTube, or paste a link.
 - Finds up to 53 instruments, including electric and acoustic guitar, bass, drums, percussion, keys and vocals.
 - Slow a song down, change its key or loop a hard part.
 - Export practice, solo or play-along tracks for one instrument, a whole section or your own combination.
 
 Songs are separated on your Mac and are never uploaded.
+
+![The start screen, with a YouTube search field and saved songs](images/library.png)
 
 ## Installing
 
